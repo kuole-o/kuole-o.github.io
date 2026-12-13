@@ -11,7 +11,7 @@ workbox.core.clientsClaim();
 
 // 注册成功后要立即缓存的资源列表
 // 具体缓存列表在gulpfile.js中配置，见下文
-workbox.precaching.precacheAndRoute([{"revision":"890e6414c6667383ff6a2ae8aebc9468","url":"./404.html"},{"revision":"02db2f639cd97479e51b275170ba1606","url":"./index.html"},{"revision":"b3eb80f3f869f42f35676cad77acce1a","url":"./js/main.js"}], {
+workbox.precaching.precacheAndRoute([{"revision":"890e6414c6667383ff6a2ae8aebc9468","url":"./404.html"},{"revision":"6e4ee1559a3417d5b910ef0327da0a35","url":"./index.html"},{"revision":"b3eb80f3f869f42f35676cad77acce1a","url":"./js/main.js"}], {
   directoryIndex: null
 });
 
